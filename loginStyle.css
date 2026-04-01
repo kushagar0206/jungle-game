@@ -1,0 +1,88 @@
+/* Login Page */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+}
+
+.form-box {
+  background-color: antiquewhite;
+  grid-column: 2/3;
+  grid-row: 2/3;
+  border-radius: 5px;
+}
+
+.login-div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-heading {
+  font-family: Arial, Helvetica, sans-serif;
+  margin-top: 5px;
+  margin-bottom: 16px;
+}
+
+.input-div {
+  display: flex;
+  flex-direction: column;
+}
+
+.uname-div {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+}
+
+.pword-div {
+  display: flex;
+  flex-direction: column;
+}
+
+input {
+  font-size: 10px;
+  padding: 5px;
+  border-radius: 5px;
+  border: 0px;
+}
+
+.s-btn {
+  font-family: sans-serif;
+  background-color: red;
+  display: flex;
+  color: white;
+  margin: auto;
+  margin-top: 10px;
+  border-radius: 5px;
+  padding: 6px;
+  border: none;
+  font-size: 12px;
+}
+
+.s-btn:hover {
+  cursor: pointer;
+}
+
+.s-btn:active {
+  cursor: pointer;
+  background-color: white;
+  color: black;
+}
+
+p {
+  display: flex;
+  justify-content: center;
+
+  font-size: 10px;
+  margin: 7px 10px;
+}
